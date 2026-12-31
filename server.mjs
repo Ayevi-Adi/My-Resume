@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 const root = process.cwd();
 const types = { '.html':'text/html; charset=utf-8', '.css':'text/css', '.js':'text/javascript', '.svg':'image/svg+xml', '.pdf':'application/pdf' };
-const publicFiles = new Set(['index.html', 'styles.css', 'app.js', 'favicon.svg', 'Aditya-Sinha_Resume.pdf']);
+const publicFiles = new Set(['index.html', 'styles.css', 'app.js', 'favicon.svg', 'profile-illustration.png', 'Aditya-Sinha_Resume.pdf']);
 http.createServer(async (req, res) => {
   try {
     const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
