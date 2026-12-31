@@ -10,5 +10,11 @@
 .motion-toggle{border:0;background:none;padding:0;color:var(--muted);font:inherit;min-height:24px}.motion-toggle:hover{color:var(--accent)}.motion-toggle:disabled{cursor:default}#copy-status{overflow-wrap:anywhere}html[data-motion=reduce]{scroll-behavior:auto}[data-motion=reduce] *,[data-motion=reduce] *::before,[data-motion=reduce] *::after{animation:none!important;transition:none!important}[data-motion=reduce] .reveal{opacity:1;transform:none}@media(max-width:480px){footer{align-items:center}footer>a{margin-left:0}.motion-toggle{min-height:36px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.motion-enabled .reveal{opacity:1;transform:none}}
 
+/* Illustrated profile portrait */
+.portrait-image{width:100%;height:100%;object-fit:cover;object-position:center 43%;animation:portrait-drift 7s ease-in-out infinite;transition:transform .45s cubic-bezier(.2,.7,.2,1),filter .45s}
+.portrait:hover .portrait-image{animation-play-state:paused;transform:scale(1.08) rotate(2deg);filter:saturate(1.12) contrast(1.04)}
+.portrait-badge{position:absolute;bottom:10px;right:10px;padding:3px 6px;border:1px solid rgba(255,255,255,.7);border-radius:4px;background:rgba(26,26,26,.72);color:#fff;font:7px monospace;letter-spacing:1px;opacity:.9}
+@keyframes portrait-drift{0%,100%{transform:scale(1.02) translate3d(0,0,0) rotate(-1deg)}50%{transform:scale(1.07) translate3d(0,-3px,0) rotate(1deg)}}
+
 /* Sythra-inspired cream, lilac, teal, periwinkle, and orange accents. */
 .primary{color:#1a1a1a}.portrait{background:linear-gradient(140deg,#f0befa,#ebdaf0)}.portrait-initials{color:#1a1a1a}.sparkle{color:#b975ca}.research-icon{background:#f47243;color:#1a1a1a}.research-card .project-category{color:#a0325a}.semantic .art-label,.semantic .art-number{color:#253355}.semantic-core{color:#e6fab9}:root[data-theme=dark] .research-card .project-category{color:#f0befa}:root[data-theme=dark] .portrait{border-color:var(--surface)}
