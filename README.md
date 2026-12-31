@@ -13,6 +13,7 @@ Then open `http://127.0.0.1:5173`.
 ## Main files
 
 - `index.html` — page content and sections
+- `theme-init.js` — applies the saved theme before the page loads
 - `styles.css` — layout, colors, responsive styles, and animations
 - `app.js` — theme switcher, navigation, dialogs, and small interactions
 - `Aditya-Sinha_Resume.pdf` — downloadable resume
